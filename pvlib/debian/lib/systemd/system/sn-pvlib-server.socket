@@ -1,0 +1,14 @@
+# SolarNode pvlib server socket unit: listens for connections to the pvlib
+# server, and starts sn-pvlib-server.service for the first one.
+#
+# To listen on another address, such as 0.0.0.0:8099 so that other computers
+# can connect, override ListenStream in a drop-in, as the sn-pvlib README shows.
+
+[Unit]
+Description=SolarNode pvlib server socket
+
+[Socket]
+ListenStream=127.0.0.1:8099
+
+[Install]
+WantedBy=sockets.target

@@ -1,7 +1,7 @@
 NAME = sn-pvlib
 DIST = 
-VERSION = 1.3.0-1$(if $(DIST),+$(DIST),)
-PATHS = usr var
+VERSION = 1.4.0-1$(if $(DIST),+$(DIST),)
+PATHS = lib usr var
 
 deb : prep
 	fpm -s dir -t deb \
@@ -13,7 +13,7 @@ deb : prep
 		--description 'SolarNode pvlib support' \
 		--license 'Apache License 2.0' \
 		-f \
-		-d 'python3 (>= 3.9)' \
+		-d 'python3 (>= 3.10)' \
 		-d 'python3-pip' \
 		-d 'python3-venv' \
 		-d 'libatlas3-base' \
@@ -22,6 +22,8 @@ deb : prep
 		-d 'libhdf5-103' \
 		-d 'libsz2' \
 		--after-install $(NAME).postinst \
+		--before-remove $(NAME).prerm \
+		--after-remove $(NAME).postrm \
 		$(PATHS)
 
 prep : 

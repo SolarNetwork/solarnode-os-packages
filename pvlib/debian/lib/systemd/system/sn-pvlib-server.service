@@ -1,0 +1,18 @@
+# SolarNode pvlib server service unit: serves the calculations of SolarNode's
+# pvlib filters over HTTP. sn-pvlib-server.socket starts it on the first
+# connection and passes it the listening socket. It exits after 30 minutes
+# without a connection, and the socket starts it again for the next one.
+
+[Unit]
+Description=SolarNode pvlib server
+Requires=sn-pvlib-server.socket
+After=sn-pvlib-server.socket
+
+[Service]
+Type=simple
+User=solar
+Group=solar
+ExecStart=/usr/share/solarnode/bin/sn-pvlib-server.sh
+SyslogIdentifier=sn-pvlib-server
+Restart=on-failure
+RestartSec=1

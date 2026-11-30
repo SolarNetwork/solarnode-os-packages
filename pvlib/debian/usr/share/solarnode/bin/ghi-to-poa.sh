@@ -7,4 +7,4 @@ if [ -r "$CONF" ]; then
 	. "$CONF"
 fi
 
-$PVLIB_VENV/bin/python3 /usr/share/solarnode/bin/ghi-to-poa.py $@
+exec "$PVLIB_VENV/bin/python3" /usr/share/solarnode/bin/ghi-to-poa.py "$@"

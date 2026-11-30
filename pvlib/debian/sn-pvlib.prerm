@@ -1,0 +1,17 @@
+#!/bin/sh
+
+# Stop the pvlib server and its socket before an upgrade or a removal, so that
+# no server keeps running the old code, or the libraries pip is about to
+# replace. After an upgrade, the postinst starts the socket again, and the next
+# connection starts the new server.
+
+case "$1" in
+	upgrade|failed-upgrade|remove|deconfigure)
+		systemctl stop sn-pvlib-server.socket sn-pvlib-server.service >/dev/null 2>&1 || true
+		;;
+esac
+
+if [ "$1" = remove ]; then
+	systemctl disable sn-pvlib-server.socket >/dev/null 2>&1 || true
+fi
+exit 0

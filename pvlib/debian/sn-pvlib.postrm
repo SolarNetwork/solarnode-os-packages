@@ -1,0 +1,13 @@
+#!/bin/sh
+
+# The prerm stopped the pvlib server and disabled its socket. A server or script
+# run as root can have left the compiled sn_pvlib module beside the scripts.
+
+case "$1" in
+	remove|purge)
+		rm -f /usr/share/solarnode/bin/__pycache__/sn_pvlib.*.pyc
+		rmdir /usr/share/solarnode/bin/__pycache__ 2>/dev/null || true
+		systemctl daemon-reload >/dev/null 2>&1 || true
+		;;
+esac
+exit 0
