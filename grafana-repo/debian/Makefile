@@ -1,5 +1,5 @@
 NAME = sn-grafana-repo
-VERSION = 1.0.0-1
+VERSION = 1.0.0-2
 PATHS = etc
 # the fingerprint of etc/apt/keyrings/grafana.asc, from https://apt.grafana.com/gpg.key
 KEY_FPR = B53AE77BADB630A683046005963FA27710458545
