@@ -10,7 +10,7 @@
 	<dependencies defaultconfmapping="runtime->default(runtime)">
 
 		<dependency org="net.solarnetwork.external" name="net.solarnetwork.external.opendnp3-bindings" rev="3.1.2.SN01"/>
-		<dependency org="net.solarnetwork.node" name="net.solarnetwork.node.io.dnp3" rev="5.1.2"/>
+		<dependency org="net.solarnetwork.node" name="net.solarnetwork.node.io.dnp3" rev="5.1.3"/>
 
 		<!-- solarnode-app-core excludes -->
 		<exclude artifact="net.solarnetwork.common"/>
@@ -32,11 +32,14 @@
 		<exclude org="org.apache.commons"/>
 		<exclude org="org.apache.tomcat"/>
 		<exclude org="org.eclipse.paho"/>
+		<exclude org="org.jspecify"/>
 		<exclude org="org.osgi"/>
 		<exclude org="org.quartz-scheduler"/>
 		<exclude org="org.slf4j"/>
 		<exclude org="org.springframework"/>
 		<exclude org="org.springframework.security"/>
 		<exclude org="org.mitre.dsmiley.httpproxy"/>
+		<exclude org="tools.jackson.core"/>
+		<exclude org="tools.jackson.dataformat"/>
 	</dependencies>
 </ivy-module>

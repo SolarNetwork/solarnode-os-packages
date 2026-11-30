@@ -12,6 +12,14 @@ make them shorter, using the following conventions:
 | `n.s.common`    | `net.solarnetwork.common` |
 | `n.s.n`         | `net.solarnetwork.node`   |
 
+## 2.1.2 - 2026-11-30
+
+| Name              | ID                               | Vers  |
+|:------------------|:---------------------------------|:------|
+| DNP3 Integration  | `n.s.n.io.dnp3`                  | 5.1.3 |
+| OpenDNP3 Bindings | `n.s.external.opendnp3-bindings` | 3.1.2 |
+
+
 ## 2.1.1 - 2026-05-08
 
 | Name              | ID                               | Vers  |
