@@ -20,9 +20,10 @@ if [ ! -d "$PVLIB_VENV" ]; then
 	python3 -m venv "$PVLIB_VENV"
 fi
 
-# install pvlib (0.13.1+ required for the solar_azimuth argument of tracking.singleaxis,
-# after 0.12 fixed bifacial night-time ground irradiance)
-$PVLIB_VENV/bin/pip3 install --upgrade --upgrade-strategy only-if-needed --prefer-binary 'pvlib>=0.13.1'
+# install pvlib (0.14.0+ required for the k and cap_adjustment arguments of pvsystem.pvwatts_dc,
+# after 0.13.1 added the solar_azimuth argument of tracking.singleaxis, and 0.12 fixed bifacial
+# night-time ground irradiance)
+$PVLIB_VENV/bin/pip3 install --upgrade --upgrade-strategy only-if-needed --prefer-binary 'pvlib>=0.14.0'
 
 # clear package cache to free space
 # pip cache not avail in Deb 10 to do: $PVLIB_VENV/bin/python3 -m pip cache purge
