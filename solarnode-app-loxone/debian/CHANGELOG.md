@@ -12,6 +12,23 @@ make them shorter, using the following conventions:
 | `n.s.common`    | `net.solarnetwork.common` |
 | `n.s.n`         | `net.solarnetwork.node`   |
 
+## 2.1.1 - 2026-12-07
+
+| Name                 | ID                       | Vers  |
+|:---------------------|:-------------------------|:------|
+| Loxone Miniserver    | `n.s.n.hw.loxone`        | 4.1.0 |
+| Loxone Setup Web App | `n.s.n.setup.web.loxone` | 4.0.2 |
+
+
+## 2.1.0 - 2026-03-31
+
+| Name                 | ID                       | Vers  |
+|:---------------------|:-------------------------|:------|
+| Loxone Miniserver    | `n.s.n.hw.loxone`        | 4.1.0 |
+| Loxone Setup Web App | `n.s.n.setup.web.loxone` | 4.0.1 |
+
+
+
 ## 2.0.0 - 2025-06-24
 
 | Name                 | ID                       | Vers  |
