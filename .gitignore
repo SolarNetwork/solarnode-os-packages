@@ -3,4 +3,5 @@
 *.deb
 *.swp
 *.txz
+__pycache__
 solarnetwork-build
